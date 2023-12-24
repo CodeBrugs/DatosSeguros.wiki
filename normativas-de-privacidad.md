@@ -42,6 +42,6 @@ Este documento establece las normativas de privacidad que deben seguirse en toda
 
 Estas normativas de privacidad pueden ser revisadas y actualizadas periódicamente para reflejar cambios en la legislación o en las prácticas internas de DatosSeguros. Se notificarán a todos los interesados sobre cualquier modificación realizada.
 
-Fecha de la última revisión: [2023]
+Fecha de la última revisión: [2024]
 
 
