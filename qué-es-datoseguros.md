@@ -16,8 +16,6 @@ DatosSeguros es un proyecto enfocado en garantizar la seguridad y privacidad de 
 
 ¡Únete a nosotros para trabajar en soluciones que protejan la información sensible y promuevan prácticas seguras! Puedes contribuir de las siguientes maneras:
 
-- [Crear un Issue](enlace-a-issues): Informa sobre problemas, sugiere nuevas funciones o comparte tus ideas.
-- [Enviar un Pull Request](enlace-a-pull-requests): Colabora directamente en el desarrollo del proyecto con mejoras y correcciones.
 
 ¡Gracias por formar parte de la comunidad de DatosSeguros!
 
