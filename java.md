@@ -64,4 +64,4 @@ public class Ejemplo_Seguro_Java {
     private static boolean verificarIntento(int intento, int numeroSecreto) {
         return intento == numeroSecreto;
     }
-}
+
