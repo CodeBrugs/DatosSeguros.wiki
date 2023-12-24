@@ -1,5 +1,3 @@
----
-
 ## ¡Gracias por contribuir a DatosSeguros!
 
 Si tienes preguntas, sugerencias o quieres colaborar, ¡no dudes en [crear un Issue](link a la sección de Issues) o [enviar un Pull Request](link a la sección de Pull Requests)!
