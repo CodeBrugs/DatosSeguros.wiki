@@ -1,5 +1,3 @@
-# # Mejores Prácticas de Seguridad
-
 Bienvenido a la página de Mejores Prácticas de Seguridad de DatosSeguros. Aquí recopilamos una serie de recomendaciones y directrices que te ayudarán a garantizar un entorno seguro para tus aplicaciones y sistemas.
 
 ## 1. Autenticación y Autorización Robustas
