@@ -29,4 +29,4 @@ Agradecemos tu interés y participación en la comunidad de DatosSeguros.
 
 ---
 
-[Regresar a la Página Principal](enlace-a-pagina-principal)
+[Regresar a la Página Principal](https://github.com/CodeBrugs/DatosSeguros/wiki)
