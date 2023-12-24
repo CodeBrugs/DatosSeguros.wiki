@@ -17,10 +17,10 @@ Medidas de Seguridad Implementadas:
 Notas:
 - [Cualquier nota o consideración relevante sobre el código].
 
-Autor: [Nombre del Autor]
-Fecha: [Fecha de creación o última modificación]
+Autor: [Brugyto]
+Fecha: [2024]
 """
-
+```markdown
 import random
 
 def main():
