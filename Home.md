@@ -7,8 +7,8 @@
 ## Contenidos
 
 1. [**Introducción a DatosSeguros**](#introducción)
-   - 1.1 [¿Qué es DatosSeguros?](#qué-es-datoseguros)
-   - 1.2 [Objetivos del Proyecto](#objetivos-del-proyecto)
+   - 1.1 [¿Qué es DatosSeguros?](qué-es-datoseguros)
+   - 1.2 [Objetivos del Proyecto](objetivos-del-proyecto)
 
 2. [**Documentación de Seguridad**](#documentación-de-seguridad)
    - 2.1 [Mejores Prácticas de Seguridad](#mejores-prácticas-de-seguridad)
@@ -18,20 +18,20 @@
    - 2.5 [Política de Seguridad de Datos](#política-de-seguridad-de-datos)
 
 3. [**Códigos de Ejemplo**](#códigos-de-ejemplo)
-   - 3.1 [Java](#java)
-   - 3.2 [Python](#python)
+   - 3.1 [Java](java)
+   - 3.2 [Python](python)
    - 3.3 [Otros Lenguajes](#otros-lenguajes)
 
 4. [**Herramientas de Seguridad**](#herramientas-de-seguridad)
    - 4.1 [Análisis Estático](#análisis-estático)
    - 4.2 [Análisis Dinámico](#análisis-dinámico)
    - 4.3 [Escaneo de Vulnerabilidades](#escaneo-de-vulnerabilidades)
-   - 4.4 [Monitoreo de Seguridad](#monitoreo-de-seguridad)
+   - 4.4 [Monitoreo de Seguridad](monitoreo-de-seguridad)
 
 5. [**Consejos para Desarrolladores**](#consejos-para-desarrolladores)
    - 5.1 [Desarrollo Seguro](#desarrollo-seguro)
    - 5.2 [Manejo de Datos Sensibles](#manejo-de-datos-sensibles)
-   - 5.3 [Seguridad en API](#seguridad-en-api)
+   - 5.3 [Seguridad en API](seguridad-en-api)
 
 6. [**Políticas y Normativas**](#políticas-y-normativas)
    - 6.1 [Plantilla de Política de Privacidad](#plantilla-de-política-de-privacidad)
@@ -41,7 +41,7 @@
 7. [**Estudios de Caso**](#estudios-de-caso)
    - 7.1 [Prevención de Violaciones](#prevención-de-violaciones)
    - 7.2 [Casos de Éxito](#casos-de-éxito)
-   - 7.3 [Análisis de Riesgos en Casos](#análisis-de-riesgos-en-casos)
+   - 7.3 [Análisis de Riesgos en Casos](análisis-de-riesgos-en-casos)
 
 8. [**Foro de Discusión**](#foro-de-discusión)
    - 8.1 [Preguntas Frecuentes](#preguntas-frecuentes)
@@ -50,7 +50,7 @@
 9. [**Recursos Educativos**](#recursos-educativos)
    - 9.1 [Libros Recomendados](#libros-recomendados)
    - 9.2 [Cursos Online](#cursos-online)
-   - 9.3 [Conferencias de Seguridad](#conferencias-de-seguridad)
+   - 9.3 [Conferencias de Seguridad](conferencias-de-seguridad)
 
 10. [**Actualizaciones y Noticias**](#actualizaciones-y-noticias)
     - 10.1 [Amenazas y Vulnerabilidades](#amenazas-y-vulnerabilidades)
@@ -59,7 +59,7 @@
 
 11. [**Contribuciones y Colaboraciones**](#contribuciones-y-colaboraciones)
     - 11.1 [Issues Pendientes](#issues-pendientes)
-    - 11.2 [Pull Requests Aceptados](#pull-requests-aceptados)
+    - 11.2 [Pull Requests Aceptados](pull-requests-aceptados)
     - 11.3 [Contribuidores Destacados](#contribuidores-destacados)
 
 12. [**Certificación de Seguridad**](#certificación-de-seguridad)
@@ -67,9 +67,9 @@
     - 12.2 [
 
 Preparación para Exámenes](#preparación-para-exámenes)
-    - 12.3 [Guía de Certificación en Seguridad](#guía-de-certificación-en-seguridad)
+    - 12.3 [Guía de Certificación en Seguridad](guía-de-certificación-en-seguridad)
 
-13. [**Desarrollo Seguro en la Nube**](#desarrollo-seguro-en-la-nube)
+13. [**Desarrollo Seguro en la Nube**](desarrollo-seguro-en-la-nube)
     - 13.1 [Buenas Prácticas en la Nube](#buenas-prácticas-en-la-nube)
     - 13.2 [Herramientas de Seguridad en la Nube](#herramientas-de-seguridad-en-la-nube)
 
