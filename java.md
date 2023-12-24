@@ -1,3 +1,4 @@
+
  * Ejemplo_Seguro_Java.java
  *
  * Este archivo proporciona un ejemplo de implementación segura en Java,
@@ -16,8 +17,9 @@
  * Notas:
  * - [Cualquier nota o consideración relevante sobre el código].
  *
- * @autor [Nombre del Autor]
- * @fecha [Fecha de creación o última modificación]
+ * @autor [Brugyto]
+ * @fecha [2024]
+```markdown
  */
 
 import java.util.Scanner;
@@ -65,3 +67,4 @@ public class Ejemplo_Seguro_Java {
         return intento == numeroSecreto;
     }
 
+}
