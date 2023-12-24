@@ -22,8 +22,6 @@ Mantenemos a la comunidad informada sobre las últimas novedades en seguridad de
 
 ¡Tú también puedes ser parte de nuestro esfuerzo por promover la seguridad de datos! Aquí tienes algunas formas de contribuir:
 
-- [Crear un Issue](enlace-a-issues): Informa sobre problemas, sugiere nuevas funciones o comparte tus ideas.
-- [Enviar un Pull Request](enlace-a-pull-requests): Colabora directamente en el desarrollo del proyecto con mejoras y correcciones.
 
 Agradecemos tu interés y participación en la comunidad de DatosSeguros.
 
