@@ -28,9 +28,6 @@ Desarrolla y documenta procedimientos claros para la gestión de incidentes de s
 
 Mantente informado sobre las últimas amenazas y vulnerabilidades. Fomenta la educación continua dentro de tu equipo y realiza sesiones de capacitación periódicas sobre seguridad de datos.
 
-## Cómo Contribuir
-
-Si tienes sugerencias adicionales o ejemplos de mejores prácticas de seguridad que te gustaría compartir, ¡no dudes en [crear un Issue](issues) o [enviar un Pull Request](pull-requests)!
 
 Agradecemos tu compromiso con la seguridad de datos en el desarrollo de software.
 
